@@ -10,7 +10,7 @@ C: B thicken by Morphology Operations
 D: C flood-filled from the center point  
 ![D](https://github.com/blueimpact/frame-generator/wiki/images/D.png)
 
-E: D subtract C  
+E: D subtracted C  
 ![E](https://github.com/blueimpact/frame-generator/wiki/images/E.png)
 
 F: Sample image, applied A as a foreground, E as a mask  
