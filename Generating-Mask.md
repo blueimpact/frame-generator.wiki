@@ -1,26 +1,19 @@
-- A: Foreground
-- B: Foreground negated
-- C: B thicken by Morphology Operations
-- D: C flood-filled from the center point
-- E: D subtract C
-- F: Sample image, applied A as a foreground, E as a mask
-
-A  
+A: Foreground  
 ![A](https://github.com/blueimpact/frame-generator/wiki/images/A.png)
 
-B  
+B: Foreground negated  
 ![B](https://github.com/blueimpact/frame-generator/wiki/images/B.png)
 
-C  
+C: B thicken by Morphology Operations  
 ![C](https://github.com/blueimpact/frame-generator/wiki/images/C.png)
 
-D  
+D: C flood-filled from the center point  
 ![D](https://github.com/blueimpact/frame-generator/wiki/images/D.png)
 
-E  
+E: D subtract C  
 ![E](https://github.com/blueimpact/frame-generator/wiki/images/E.png)
 
-F  
+F: Sample image, applied A as a foreground, E as a mask  
 ![F](https://github.com/blueimpact/frame-generator/wiki/images/F.png)
 
 ### ImageMagick commands
