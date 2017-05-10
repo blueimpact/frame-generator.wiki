@@ -52,7 +52,7 @@ Here is the usage notes with screenshots for the version 1.0
 
 
    Example of a ForeGround png
-![Foreground png](https://github.com/blueimpfileact/frame-generator/wiki/screenshots/Screenshot_20170510_130348.png)
+![Foreground png](https://github.com/blueimpact/frame-generator/wiki/screenshots/Screenshot_20170510_130348.png)
 
    Corresponding mask file
 ![Foreground mask](https://github.com/blueimpact/frame-generator/wiki/screenshots/Screenshot_20170510_130407.png)
